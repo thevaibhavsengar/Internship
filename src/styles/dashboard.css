@@ -1,0 +1,37 @@
+.navbar {
+  background-color: #2563eb;
+  color: white;
+  padding: 15px 20px;
+}
+
+.navbar h2 {
+  font-size: 22px;
+}
+.sidebar {
+  width: 220px;
+  background-color: #1e3a8a;
+  color: white;
+  min-height: calc(100vh - 60px);
+  padding-top: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 15px 20px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background-color: #2563eb;
+}
+.dashboard-container {
+  display: flex;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
