@@ -1,4 +1,20 @@
 {
+<<<<<<< HEAD
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.1"
+=======
   "name": "internship",
   "version": "0.1.0",
   "private": true,
@@ -39,5 +55,6 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+>>>>>>> 20a0f044508056063bbbc22313d2f3da019054c2
   }
 }
