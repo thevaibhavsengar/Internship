@@ -1,0 +1,50 @@
+.navbar {
+  height: 70px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  border-bottom: 1px solid #030304;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-left h2 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #000;
+}
+
+.navbar-left p {
+  font-size: 17px;
+  color: #000;
+  margin-top: 4px;
+}
+
+.admin-badge {
+  background: #000;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar-left h2 {
+    font-size: 20px;
+  }
+
+  .navbar-left p {
+    display: none;
+  }
+
+  .admin-badge {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}

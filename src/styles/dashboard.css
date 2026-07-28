@@ -1,37 +1,143 @@
-.navbar {
-  background-color: #2563eb;
+.dashboard {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+/* Header */
+.dashboard-header {
+  background: linear-gradient(135deg, #000, #3c43aa);
   color: white;
-  padding: 15px 20px;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.2);
 }
 
-.navbar h2 {
-  font-size: 22px;
-}
-.sidebar {
-  width: 220px;
-  background-color: #1e3a8a;
-  color: white;
-  min-height: calc(100vh - 60px);
-  padding-top: 20px;
+.dashboard-header h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
 }
 
-.sidebar ul {
-  list-style: none;
+.dashboard-header p {
+  font-size: 16px;
+  opacity: 0.95;
 }
 
-.sidebar li {
-  padding: 15px 20px;
+/* Cards */
+.dashboard-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.dashboard-card {
+  flex: 1;
+  min-width: 220px;
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-card .icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.dashboard-card h2 {
+  color: #020303;
+  font-size: 38px;
+}
+
+/* Quick Actions */
+.quick-actions {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.quick-actions h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  border: none;
+  padding: 14px 25px;
+  border-radius: 10px;
+  font-size: 16px;
   cursor: pointer;
+  transition: 0.3s;
+  color: white;
 }
 
-.sidebar li:hover {
-  background-color: #2563eb;
+.register-btn {
+  background: #35ab33;
+}
+
+.register-btn:hover {
+  background: #2be228;
+}
+
+.view-btn {
+  background: #292e8d;
+}
+
+.view-btn:hover {
+  background: #193be3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-cards {
+    flex-direction: column;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
 }
 .dashboard-container {
   display: flex;
+  min-height: calc(100vh - 70px); /* 70px = navbar height */
 }
 
 .main-content {
   flex: 1;
-  padding: 20px;
+  background: #f8fafc;
+  padding: 30px;
 }

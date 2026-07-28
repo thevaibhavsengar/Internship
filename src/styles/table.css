@@ -1,0 +1,105 @@
+.view-container {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.table-header h1 {
+  color: #333;
+}
+
+.table-header input {
+  padding: 10px 15px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.table-header input:focus {
+  border-color: #0d6efd;
+}
+
+.intern-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.intern-table th {
+  background: #010101dd;
+  color: white;
+  padding: 15px;
+}
+
+.intern-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.intern-table tr:hover {
+  background: #bdc0c2;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 14px;
+  margin: 0 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.edit-btn {
+  background: #408732;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #355632;
+}
+
+.delete-btn {
+  background: #b12a37;
+}
+
+.delete-btn:hover {
+  background: #81212b;
+}
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #666;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .table-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .table-header input {
+    width: 100%;
+  }
+
+  .intern-table {
+    display: block;
+    overflow-x: auto;
+  }
+}

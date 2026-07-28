@@ -1,30 +1,32 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import {useState} from 'react';
-
-
-
+import ProtectedRoute from "./components/ProtectedRoute";
 import Login from "./pages/Login";
 import AdminDashboard from "./pages/AdminDashboard";
-import RegisterInterns from "./pages/RegisterIntern";
+import RegisterIntern from "./pages/RegisterIntern";
 import ViewInterns from "./pages/ViewInterns";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 function App() {
-  const [interns, setInterns] = useState([]);
-  const addIntern = (newIntern) => {
-    setInterns([...interns, newIntern]);
-  };
-  const deleteIntern = (index) => {
-  const updatedInterns = interns.filter((intern, i) => i !== index);
-  setInterns(updatedInterns);
-};
   return (
     <BrowserRouter>
+    <>
       <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/admin" element={<AdminDashboard />} />
-        <Route path="/register" element={<RegisterInterns addIntern={addIntern} />} />
-        <Route path="/view" element={<ViewInterns interns={interns} deleteIntern={deleteIntern}/>} />
+        <Route path="/admin" element={ <ProtectedRoute> <AdminDashboard /> </ProtectedRoute>} />
+        <Route path="/register" element={<ProtectedRoute> <RegisterIntern /> </ProtectedRoute>} />
+        <Route path="/register/:id" element={<ProtectedRoute> <RegisterIntern /> </ProtectedRoute>} />
+        <Route path="/view" element={<ProtectedRoute> <ViewInterns /> </ProtectedRoute>} />
       </Routes>
+       <ToastContainer
+          position="top-right"
+          autoClose={2500}
+          hideProgressBar={false}
+          closeOnClick
+          pauseOnHover
+          theme="colored"
+        />
+      </>
     </BrowserRouter>
   );
 }
